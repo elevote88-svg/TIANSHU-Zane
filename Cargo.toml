@@ -1,0 +1,14 @@
+[package]
+name = "tianshu-zane"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "TIANSHU YT 頻道蒐集系統（Z-01）"
+
+[dependencies]
+hex = "0.4"
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync"] }

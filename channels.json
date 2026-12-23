@@ -1,0 +1,335 @@
+{
+ "version": 1,
+ "generated_at": "2026-12-23T15:26:00+08:00",
+ "note": "TIANSHU YT 頻道蒐集系統（Z-01）頻道清單：取自 config/channels_resolved.json 的 verified 頻道（41 個）；感观实验室 needs_manual 未列入。",
+ "channels": [
+  {
+   "id": "tech_ai-01",
+   "group": "tech_ai",
+   "name": "零度解說",
+   "channel_id": "UCvijahEyGtvMpmMHBu4FS2w",
+   "handle": "@lingdujieshuo",
+   "enabled": true
+  },
+  {
+   "id": "tech_ai-02",
+   "group": "tech_ai",
+   "name": "泛科學院",
+   "channel_id": "UCATnB3v_NkTTd9iD_4W2A-g",
+   "handle": "@panscischool",
+   "enabled": true
+  },
+  {
+   "id": "tech_ai-03",
+   "group": "tech_ai",
+   "name": "程序员御风",
+   "channel_id": "UChHckTPX_9HPIebpC0eOsIQ",
+   "handle": "@bywind1990",
+   "enabled": true
+  },
+  {
+   "id": "tech_ai-04",
+   "group": "tech_ai",
+   "name": "技术爬爬虾",
+   "channel_id": "UCa6D2k5qhpOI9I-WT8fpd6g",
+   "handle": "@tech-shrimp",
+   "enabled": true
+  },
+  {
+   "id": "tech_ai-05",
+   "group": "tech_ai",
+   "name": "木子AI研究所",
+   "channel_id": "UCBCA9oEjXph18jir5USpvBw",
+   "handle": "@muziailab",
+   "enabled": true
+  },
+  {
+   "id": "tech_ai-06",
+   "group": "tech_ai",
+   "name": "厂长Whycall",
+   "channel_id": "UClkMmnf9yOKbYRMfOv1HvwA",
+   "handle": "@whycallqq",
+   "enabled": true
+  },
+  {
+   "id": "tech_ai-07",
+   "group": "tech_ai",
+   "name": "Papaya Class",
+   "channel_id": "UCdEpz2A4DzV__4C1x2quKLw",
+   "handle": "@papayaclass",
+   "enabled": true
+  },
+  {
+   "id": "tech_ai-08",
+   "group": "tech_ai",
+   "name": "Oh That AJ",
+   "channel_id": "UCToCyBRLhzJ__vmewBf5rIg",
+   "handle": "@ohthataj",
+   "enabled": true
+  },
+  {
+   "id": "tech_ai-09",
+   "group": "tech_ai",
+   "name": "WOW哥Insight",
+   "channel_id": "UCUruNDxpAAIsagdOH9cBuXA",
+   "handle": "@wow.insight",
+   "enabled": true
+  },
+  {
+   "id": "tech_ai-10",
+   "group": "tech_ai",
+   "name": "小天摄影",
+   "channel_id": "UCtTgzDBSQMI817ZU_PLu7gg",
+   "handle": "@xiaotianfotos",
+   "enabled": true
+  },
+  {
+   "id": "tech_ai-11",
+   "group": "tech_ai",
+   "name": "吳可",
+   "channel_id": "UC51FT5EeNPiiQzatlA2RlRA",
+   "handle": "@wuke",
+   "enabled": true
+  },
+  {
+   "id": "tech_ai-12",
+   "group": "tech_ai",
+   "name": "FUN科技",
+   "channel_id": "UCE7UCIEDIbinkMnNOtSyqzg",
+   "handle": "@FUN-rp3dq",
+   "enabled": true
+  },
+  {
+   "id": "tech_ai-13",
+   "group": "tech_ai",
+   "name": "Gitcovery",
+   "channel_id": "UCBnIBXjWVKnkxDOwChuBHFA",
+   "handle": "@GitCovery",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-01",
+   "group": "news_finance",
+   "name": "TVBS新聞",
+   "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
+   "handle": "@TVBSNEWS01",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-02",
+   "group": "news_finance",
+   "name": "TVBS財經",
+   "channel_id": "UCYDaGPmMfSXViITpPYDKIcw",
+   "handle": "@TVBSFinanceLive",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-03",
+   "group": "news_finance",
+   "name": "東森新聞",
+   "channel_id": "UCR3asjvr_WAaxwJYEDV_Bfw",
+   "handle": "@newsebc",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-04",
+   "group": "news_finance",
+   "name": "東森財經",
+   "channel_id": "UCuzqko_GKcj9922M1gUo__w",
+   "handle": "@57ETFN",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-05",
+   "group": "news_finance",
+   "name": "三立新聞",
+   "channel_id": "UCIU8ha-NHmLjtUwU7dFiXUA",
+   "handle": "@setn",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-06",
+   "group": "news_finance",
+   "name": "民視新聞",
+   "channel_id": "UC2VmWn8dAqkzlQqvy02E1PA",
+   "handle": "@FTV_News",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-07",
+   "group": "news_finance",
+   "name": "寰宇財經",
+   "channel_id": "UCSZwcE1d1SAGyc1yvQGSOjQ",
+   "handle": "@globalmoneytv",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-08",
+   "group": "news_finance",
+   "name": "中天新聞",
+   "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
+   "handle": "@中天新聞CtiNews",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-09",
+   "group": "news_finance",
+   "name": "台視新聞",
+   "channel_id": "UC8ROUUjHzEQm-ndb69CX8Ww",
+   "handle": "@TTV_NEWS",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-10",
+   "group": "news_finance",
+   "name": "華視新聞",
+   "channel_id": "UCDCJyLpbfgeVE9iZiEam-Kg",
+   "handle": "@CtsTw",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-11",
+   "group": "news_finance",
+   "name": "公視新聞",
+   "channel_id": "UCexpzYDEnfmAvPSfG4xbcjA",
+   "handle": "@PNNPTS",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-12",
+   "group": "news_finance",
+   "name": "年代新聞",
+   "channel_id": "UCHBv5vSp3pETSLq8oWTsmqA",
+   "handle": "@年代新聞CH50",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-13",
+   "group": "news_finance",
+   "name": "壹電視",
+   "channel_id": "UC6hWBu1hfbNNk8Yeokd5aZQ",
+   "handle": "@壹電視NEXTTV",
+   "enabled": true
+  },
+  {
+   "id": "news_finance-14",
+   "group": "news_finance",
+   "name": "寰宇新聞",
+   "channel_id": "UCp2f7tGJGN6R9Muxipem8Nw",
+   "handle": "@globalnewstw",
+   "enabled": true
+  },
+  {
+   "id": "extra-01",
+   "group": "extra",
+   "name": "曲博科技教室",
+   "channel_id": "UCq8Xi8muhehxRMIK76I1jog",
+   "handle": "@ansforce",
+   "enabled": true
+  },
+  {
+   "id": "extra-02",
+   "group": "extra",
+   "name": "電獺少女",
+   "channel_id": "UCAr4MVsPBKjhg5eLDDpbDFg",
+   "handle": "@aottergirls",
+   "enabled": true
+  },
+  {
+   "id": "extra-03",
+   "group": "extra",
+   "name": "PanSci 泛科學",
+   "channel_id": "UCuHHKbwC0TWjeqxbqdO-N_g",
+   "handle": "@PanScitw",
+   "enabled": true
+  },
+  {
+   "id": "extra-04",
+   "group": "extra",
+   "name": "TechNews 科技新報",
+   "channel_id": "UCmRq5PBq7c38aiKRNRVl1ZA",
+   "handle": "@TechNews",
+   "enabled": true
+  },
+  {
+   "id": "extra-05",
+   "group": "extra",
+   "name": "數位時代",
+   "channel_id": "UCEM0RnhFSxmk1vNQdNThYKQ",
+   "handle": "@bnext_official",
+   "enabled": true
+  },
+  {
+   "id": "extra-06",
+   "group": "extra",
+   "name": "INSIDE",
+   "channel_id": "UC5MwBnaH11q1nO2r4hiv5BQ",
+   "handle": "@inside6202",
+   "enabled": true
+  },
+  {
+   "id": "extra-07",
+   "group": "extra",
+   "name": "M觀點",
+   "channel_id": "UCT3uWFvKLVpRnEealmRwvrw",
+   "handle": "@miulaviewpoint",
+   "enabled": true
+  },
+  {
+   "id": "extra-08",
+   "group": "extra",
+   "name": "股癌 Gooaye",
+   "channel_id": "UC23rnlQU_qE3cec9x709peA",
+   "handle": "@Gooaye",
+   "enabled": true
+  },
+  {
+   "id": "extra-09",
+   "group": "extra",
+   "name": "財經M平方",
+   "channel_id": "UC6LU7FUBvbFCh_cQasrHZ_Q",
+   "handle": "@MacroMicro_tw",
+   "enabled": true
+  },
+  {
+   "id": "extra-10",
+   "group": "extra",
+   "name": "游庭皓的財經皓角",
+   "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+   "handle": "@yutinghaofinance",
+   "enabled": true
+  },
+  {
+   "id": "extra-11",
+   "group": "extra",
+   "name": "AI Explained",
+   "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+   "handle": "@aiexplained-official",
+   "enabled": true
+  },
+  {
+   "id": "extra-12",
+   "group": "extra",
+   "name": "Two Minute Papers",
+   "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+   "handle": "@TwoMinutePapers",
+   "enabled": true
+  },
+  {
+   "id": "extra-13",
+   "group": "extra",
+   "name": "Matt Wolfe",
+   "channel_id": "UChpleBmo18P08aKCIgti38g",
+   "handle": "@mreflow",
+   "enabled": true
+  },
+  {
+   "id": "extra-14",
+   "group": "extra",
+   "name": "Linus Tech Tips",
+   "channel_id": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+   "handle": "@LinusTechTips",
+   "enabled": true
+  }
+ ]
+}

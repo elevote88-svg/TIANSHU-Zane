@@ -1,0 +1,99 @@
+name: collect
+
+on:
+  schedule:
+    # 每 3 小時的 37 分（UTC）＝ 台灣時間 03:37、06:37、09:37…
+    - cron: '37 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      only:
+        description: '只抓指定頻道 id（逗號分隔；留空＝全部）'
+        required: false
+        default: ''
+      group:
+        description: '只抓指定組別（news_finance／tech_ai／extra；留空＝全部）'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zane-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: build
+        run: cargo build --release --locked
+
+      - name: collect
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          ARGS=""
+          if [ -n "${{ inputs.only }}" ]; then
+            ARGS="$ARGS --only ${{ inputs.only }}"
+          fi
+          if [ -n "${{ inputs.group }}" ]; then
+            ARGS="$ARGS --group ${{ inputs.group }}"
+          fi
+          ./target/release/tianshu-zane collect \
+            --config channels.json --out out \
+            --limit 15 --concurrency 1 --sleep-ms 600 $ARGS
+
+      - name: summary
+        if: always()
+        run: |
+          if [ -f out/runs.jsonl ]; then
+            echo '### YT 頻道蒐集結果' >> "$GITHUB_STEP_SUMMARY"
+            echo '```json' >> "$GITHUB_STEP_SUMMARY"
+            tail -1 out/runs.jsonl >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: publish to data branch
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ ! -f out/runs.jsonl ]; then
+            echo "沒有執行結果，跳過發佈"
+            exit 0
+          fi
+          git config --global user.name "tianshu-bot"
+          git config --global user.email "tianshu-bot@users.noreply.github.com"
+          REMOTE="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          WORK="$RUNNER_TEMP/data-repo"
+          rm -rf "$WORK"
+          if git ls-remote --exit-code --heads "$REMOTE" data >/dev/null 2>&1; then
+            git clone --branch data --single-branch "$REMOTE" "$WORK"
+          else
+            mkdir -p "$WORK"
+            cd "$WORK"
+            git init -b data
+            git remote add origin "$REMOTE"
+          fi
+          cd "$WORK"
+          mkdir -p data
+          if ls "$GITHUB_WORKSPACE"/out/data/*.jsonl >/dev/null 2>&1; then
+            cp "$GITHUB_WORKSPACE"/out/data/*.jsonl data/
+          fi
+          cp "$GITHUB_WORKSPACE"/out/runs.jsonl runs.jsonl
+          git add data runs.jsonl
+          if git diff --cached --quiet; then
+            echo "沒有新資料，不 commit"
+          else
+            git commit -m "data: yt collect $(date -u +%FT%TZ)"
+            git push origin data
+          fi
