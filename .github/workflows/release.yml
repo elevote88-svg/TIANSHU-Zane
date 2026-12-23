@@ -1,0 +1,48 @@
+name: release
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: build
+        run: cargo build --release --locked
+
+      - name: package
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          cp target/release/tianshu-zane dist/
+          cp channels.json dist/
+          tar -C dist -czf tianshu-zane-linux-x86_64.tar.gz .
+          sha256sum tianshu-zane-linux-x86_64.tar.gz > tianshu-zane-linux-x86_64.tar.gz.sha256
+          cat tianshu-zane-linux-x86_64.tar.gz.sha256
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tianshu-zane-linux-x86_64
+          path: |
+            tianshu-zane-linux-x86_64.tar.gz
+            tianshu-zane-linux-x86_64.tar.gz.sha256
+          retention-days: 30
+
+      - name: release (tag only)
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release create "${GITHUB_REF_NAME}" tianshu-zane-linux-x86_64.tar.gz* --title "${GITHUB_REF_NAME}" --notes "Linux x86_64 build (NAS / 本機 Linux 用)"
